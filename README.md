@@ -1,4 +1,16 @@
-# 第一份作品 · 第一台电脑 (1984 / Blastar)
+<div align="center">
+
+# 第一份作品 · 第一台电脑 (1984 Blastar)
+
+[![Play Live](https://img.shields.io/badge/▶%20Play%20Live-GitHub%20Pages-e11d48?style=for-the-badge)](https://yuanquanlink.github.io/diyifenzuopin-1984/)
+[![Stars](https://img.shields.io/github/stars/yuanquanlink/diyifenzuopin-1984?style=for-the-badge&color=f59e0b)](https://github.com/yuanquanlink/diyifenzuopin-1984/stargazers)
+[![License: MIT](https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge)](LICENSE)
+
+> 走进 1984 年的房间，坐在旧电脑前翻阅手册，并在 CRT 屏幕上亲手试玩 *Blastar*。
+
+</div>
+
+---
 
 > 「十二岁，一九八三年。三天把手册看完。一九八四年，写出 Blastar，卖给《PC and Office Technology》，五百美元。」
 
