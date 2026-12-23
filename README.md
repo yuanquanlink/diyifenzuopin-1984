@@ -41,3 +41,7 @@ python -m http.server 8080
 - [第一份作品（CRT 卡带篇）](https://github.com/yuanquanlink/diyifenzuopin)（[试玩](https://yuanquanlink.github.io/diyifenzuopin/)）
 - **本仓库**：[第一台电脑 · 1984 Blastar](https://yuanquanlink.github.io/diyifenzuopin-1984/)
 - [Facemash 宿舍原型篇](https://github.com/yuanquanlink/diyifenzuopin-facemash)（[试玩](https://yuanquanlink.github.io/diyifenzuopin-facemash/)）
+
+## 开发历程
+
+- [基于 GitHub 提交记录整理的开发历程](docs/development-history.md)
